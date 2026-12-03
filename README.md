@@ -90,9 +90,8 @@ The webapp runs the image `adamdayniold/crud-mongodb`, built and published by th
 ## Known limitations and next steps
 
 - The cluster is created with k3s's bundled Traefik disabled. Otherwise it holds ports 80/443, the NGF `svclb` pod stays `Pending`, and requests to `webapp.local` get Traefik's 404.
-- The app only logs at startup, so its log panel is sparse until it logs requests.
 - The image tag in `values.yaml` is bumped by hand after each `stage` build. Planned: Flux image automation, which needs a sortable tag format from the application's CI.
-- Planned: request-level metrics, an SLO-based alert and a blackbox probe.
+- Planned: an SLO-based alert and a blackbox probe.
 
 ## Related repositories
 
