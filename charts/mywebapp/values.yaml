@@ -31,7 +31,7 @@ mongo:
 webapp:
   image:
     repository: adamdayniold/crud-mongodb
-    tag: "sha-77c9ac97c98b4df50406c78e8d0c65ef97e2174d"
+    tag: "sha-844f5e84de8ed41dae9e096f59f4422eba3ed98a"
     pullPolicy: IfNotPresent
   livenessProbe:
     path: "/api/health"
